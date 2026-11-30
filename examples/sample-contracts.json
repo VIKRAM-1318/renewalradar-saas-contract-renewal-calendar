@@ -1,0 +1,27 @@
+{
+  "as_of_date": "2026-11-30",
+  "horizon_days": 180,
+  "contracts": [
+    {
+      "vendor": "ExampleCloud Inc.",
+      "service": "Analytics Suite",
+      "agreement_id": "MSA-2025-01",
+      "end_date": "2027-03-31",
+      "notice_days": 60,
+      "renewal_type": "Auto-renew annual",
+      "price_change": "Up to 7% CPI cap",
+      "owner": "Data Platform Lead"
+    },
+    {
+      "vendor": "ExampleDesk Ltd",
+      "service": "Helpdesk Pro",
+      "agreement_id": "OF-2026-04",
+      "end_date": "2027-02-15",
+      "notice_days": null,
+      "renewal_type": "Annual vs month-to-month",
+      "amendment_conflict": true,
+      "conflict_detail": "Order form states annual renewal; Amendment 1 states month-to-month.",
+      "owner": null
+    }
+  ]
+}
